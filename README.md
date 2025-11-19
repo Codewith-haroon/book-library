@@ -14,11 +14,11 @@ A React app showcasing a collection of books using reusable components, built wi
 - Unique `key` prop for each book
 
 ## Links
-- **GitHub Repository:** [your-github-link]
-- **Live Website:** [your-deployment-link]
+- **GitHub Repository:** [https://github.com/ThahaniHussain/book-library.git]
+- **Live Website:** [neon-churros-4be850.netlify.app]
 
 ## Run Locally
 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/book-library.git
+git clone https://github.com/ThahaniHussain/book-library.git
 cd book-library
